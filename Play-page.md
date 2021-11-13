@@ -1,1 +1,1 @@
-Welcome to the test-task wiki!
+this is a play page
